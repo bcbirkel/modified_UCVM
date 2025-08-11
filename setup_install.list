@@ -1,0 +1,175 @@
+{
+  "libraries": {
+    "Euclid3": {
+      "Ask": "no", 
+      "Install": "true", 
+      "Path": "euclid3", 
+      "Required": "yes", 
+      "Size": "4.7M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/euclid3-1.3.tar.gz"
+    }, 
+    "FFTW": {
+      "Ask": "no", 
+      "CompileFlags": "--enable-fortran=no", 
+      "Install": "true", 
+      "Path": "fftw", 
+      "Required": "yes", 
+      "Size": "44M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/fftw-3.3.3.tar.gz"
+    }, 
+    "HDF5": {
+      "Ask": "no", 
+      "Path": "hdf5", 
+      "Prerequisites": "Dynamic", 
+      "Required": "no", 
+      "URL": "http://www.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.8.11.tar.gz"
+    }, 
+    "NetCDF": {
+      "Ask": "no", 
+      "Needs": "HDF5", 
+      "Path": "netcdf", 
+      "Prerequisites": "Dynamic", 
+      "Required": "no", 
+      "URL": "http://www.unidata.ucar.edu/downloads/netcdf/ftp/netcdf-4.3.0.tar.gz"
+    }, 
+    "Proj4": {
+      "Ask": "no", 
+      "CompileFlags": "--with-jni=no", 
+      "Install": "true", 
+      "Path": "proj-5", 
+      "Required": "yes", 
+      "Size": "30M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/proj-5.0.0.tar.gz"
+    }
+  }, 
+  "models": {
+    "CCA": {
+      "Abbreviation": "cca", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cca --with-cca-lib-path=lib --with-cca-include-path=include", 
+      "Libraries": [
+        "euclid3", 
+        "proj-5"
+      ], 
+      "Order": "6", 
+      "Path": "cca", 
+      "Size": "9.2G", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cca.tar.gz", 
+      "Version": "0.6"
+    }, 
+    "CS173": {
+      "Abbreviation": "cs173", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cs173 --with-cs173-lib-path=lib --with-cs173-include-path=include", 
+      "Libraries": [
+        "euclid3", 
+        "proj-5"
+      ], 
+      "Order": "9", 
+      "Path": "cs173", 
+      "Size": "72G", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cs173.tar.gz", 
+      "Version": "1.0"
+    }, 
+    "CS173H": {
+      "Abbreviation": "cs173h", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cs173h --with-cs173h-lib-path=lib --with-cs173h-include-path=include", 
+      "Libraries": [
+        "euclid3", 
+        "proj-5"
+      ], 
+      "Order": "10", 
+      "Path": "cs173h", 
+      "Size": "72G", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cs173h.tar.gz", 
+      "Version": "1.0"
+    }, 
+    "CV": {
+      "Abbreviation": "cv", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cv --with-cv-lib-path=lib --with-cv-include-path=include", 
+      "Install": "true", 
+      "Libraries": [
+        "euclid3", 
+        "proj-5"
+      ], 
+      "Order": "7", 
+      "Path": "cv", 
+      "Size": "396M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cv.tar.gz", 
+      "Version": "1.0"
+    }, 
+    "CVM-H": {
+      "Abbreviation": "cvmh", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cvmh --with-cvmh-include-path=include --with-cvmh-lib-path=lib --with-gctpc-lib-path=lib --with-cvmh-model-path=model", 
+      "Install": "true", 
+      "Order": "4", 
+      "Path": "cvmh1511", 
+      "Size": "1.6G", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cvmh-15.1.1.tar.gz", 
+      "Version": "15.1.1"
+    }, 
+    "CVM-S4": {
+      "Abbreviation": "cvms", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cvms --with-cvms-include-path=include --with-cvms-lib-path=lib --with-cvms-model-path=src", 
+      "Order": "1", 
+      "Path": "cvms", 
+      "Size": "326M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cvms4.tar.gz", 
+      "Version": "4"
+    }, 
+    "CVM-S4.26": {
+      "Abbreviation": "cvms5", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cvms5 --with-cvms5-lib-path=lib --with-cvms5-include-path=include", 
+      "Install": "true", 
+      "Libraries": [
+        "euclid3", 
+        "proj-5"
+      ], 
+      "Order": "2", 
+      "Path": "cvms5", 
+      "Size": "1.2G", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cvms5.tar.gz", 
+      "Version": "5.0"
+    }, 
+    "CVM-S4.26.M01": {
+      "Abbreviation": "cvmsi", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cvmsi --with-cvmsi-lib-path=lib --with-cvmsi-include-path=include --with-cvmsi-model-path=model/i26", 
+      "Order": "3", 
+      "Path": "cvms426", 
+      "Size": "1.6G", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cvms426.tar.gz", 
+      "Version": "4.26"
+    }, 
+    "CenCalVM": {
+      "Abbreviation": "cencal", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-cencal --with-cencal-lib-path=lib --with-cencal-include-path=include/cencalvm/query/ --with-cencal-model-path=model/USGSBayAreaVM-08.3.0.etree --with-cencal-extmodel-path=model/USGSBayAreaVMExt-08.3.0.etree", 
+      "Order": "5", 
+      "Path": "cencal", 
+      "Size": "17M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/cencal080.tar.gz", 
+      "Version": "0.8.0"
+    }, 
+    "IV": {
+      "Abbreviation": "iv", 
+      "Ask": "yes", 
+      "Flags": "--enable-model-iv --with-iv-lib-path=lib --with-iv-include-path=include", 
+      "Install": "true", 
+      "Libraries": [
+        "euclid3", 
+        "proj-5"
+      ], 
+      "Order": "8", 
+      "Path": "iv", 
+      "Size": "208M", 
+      "URL": "http://hypocenter.usc.edu/research/ucvmc/V19_4/iv.tar.gz", 
+      "Version": "1.0"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Installation Instructions
+
+This is a modification of the original UCVM program located here: https://github.com/SCECcode/UCVMC
+
+The scripts below must be edited to point to the right directories.
+
+Install using install_all_ucvm.sh script, which installs the necessary models and libraries needed to reproduce our research.
+
+First, run ln_to_ucvm.sh in ./largefiles to link the libraries and models to the ./work directory.
