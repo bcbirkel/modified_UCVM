@@ -1,0 +1,4 @@
+<map id="pycvm.elevation_profile.plot" name="pycvm.elevation_profile.plot">
+<area shape="rect" id="node1" title="Plots a new elevation profile using all the default plotting options." alt="" coords="273,5,458,31"/>
+<area shape="rect" id="node2" href="$d3/d1d/namespacepycvm_1_1elevation__profile.html#a08b79f94379a9004aa7055092934968f" title="Adds the elevation profile to a pre&#45;existing plot." alt="" coords="5,5,225,31"/>
+</map>

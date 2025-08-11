@@ -1,0 +1,14 @@
+<map id="cleanup" name="cleanup">
+<area shape="rect" id="node1" title=" " alt="" coords="5,104,73,129"/>
+<area shape="rect" id="node2" href="$dc/d16/mpi-bench_8c.html#a86c8567045ccea9f8e0d2423379a958e" title=" " alt="" coords="128,5,234,31"/>
+<area shape="rect" id="node3" href="$d4/d0e/fftw-bench_8c.html#aa00eefa7e174f93f6ca868d3ef7a0962" title=" " alt="" coords="141,55,222,80"/>
+<area shape="rect" id="node8" href="$d4/d0e/fftw-bench_8c.html#a37e66e5fd4c261d0b055bc016202338e" title=" " alt="" coords="152,104,211,129"/>
+<area shape="rect" id="node9" href="$d9/df5/threads_2api_8c.html#ad58a0dddf0b2633de3855e876d9147f4" title=" " alt="" coords="121,153,241,179"/>
+<area shape="rect" id="node12" href="$dc/d16/mpi-bench_8c.html#a7f60d4195dafb823665d332cd5414d2f" title=" " alt="" coords="131,203,231,228"/>
+<area shape="rect" id="node4" href="$d7/d66/bench-user_8h.html#a8c9b33aeea62eb31889f10e075403ce5" title=" " alt="" coords="303,5,387,31"/>
+<area shape="rect" id="node5" href="$d2/da6/export-wisdom_8c.html#a40f33839615bd929d6b2d894e426e635" title=" " alt="" coords="289,55,400,80"/>
+<area shape="rect" id="node7" href="$d7/d66/bench-user_8h.html#a38ae8452266dd516f74f43d07cecd383" title=" " alt="" coords="303,104,387,129"/>
+<area shape="rect" id="node6" href="$d3/d00/ifftw_8h.html#ac5d385cf0d1d8f47e4522e0eccc36ab7" title=" " alt="" coords="448,55,525,80"/>
+<area shape="rect" id="node10" href="$d7/dab/mpi_2api_8c.html#a84ed9a87ced470f68be66314e4c0caf5" title=" " alt="" coords="325,153,364,179"/>
+<area shape="rect" id="node11" href="$d7/dab/mpi_2api_8c.html#a91da0e4fea18cc397b9925d9ab61b7ba" title=" " alt="" coords="311,203,379,228"/>
+</map>

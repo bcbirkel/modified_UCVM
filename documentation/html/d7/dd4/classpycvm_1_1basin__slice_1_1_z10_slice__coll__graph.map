@@ -1,0 +1,5 @@
+<map id="pycvm.basin_slice.Z10Slice" name="pycvm.basin_slice.Z10Slice">
+<area shape="rect" id="node1" title="Gets a Z1.0 data map." alt="" coords="22,165,207,191"/>
+<area shape="rect" id="node2" href="$d2/d49/classpycvm_1_1basin__slice_1_1_basin_slice.html" title="Gets a horizontal slice of the basin data." alt="" coords="17,92,213,117"/>
+<area shape="rect" id="node3" href="$d3/d2b/classpycvm_1_1horizontal__slice_1_1_horizontal_slice.html" title="Plots a horizontal slice starting at a given Point &#160;to another Point ." alt="" coords="5,5,225,44"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="setup" name="setup">
+<area shape="rect" id="node1" title=" " alt="" coords="5,155,59,180"/>
+<area shape="rect" id="node2" href="$d4/d0e/fftw-bench_8c.html#a37e66e5fd4c261d0b055bc016202338e" title=" " alt="" coords="303,129,361,155"/>
+<area shape="rect" id="node3" href="$db/def/forget-wisdom_8c.html#abaf1731a3d6926cc41fa4fd502e2d911" title=" " alt="" coords="107,55,215,80"/>
+<area shape="rect" id="node4" href="$d6/dcd/malloc_8c.html#a2165c9549b29c8ff0fea6e319fcffc01" title=" " alt="" coords="139,5,183,31"/>
+<area shape="rect" id="node6" href="$d6/dcd/malloc_8c.html#a75959d29f1a09c6932e3b4857f2c8870" title=" " alt="" coords="131,104,191,129"/>
+<area shape="rect" id="node8" href="$d4/d0e/fftw-bench_8c.html#a4d403c7feb424ff9b5c973ea71a174d5" title=" " alt="" coords="122,228,200,253"/>
+<area shape="rect" id="node11" href="$d7/d66/bench-user_8h.html#a8c9b33aeea62eb31889f10e075403ce5" title=" " alt="" coords="290,425,374,451"/>
+<area shape="rect" id="node16" href="$d3/dc7/hook_8c.html#a6cc3614c655c92207f75ae0104dc97ac" title=" " alt="" coords="115,329,207,355"/>
+<area shape="rect" id="node5" href="$d3/d00/ifftw_8h.html#a676ac49af6ccc4595192c2cacafad5aa" title=" " alt="" coords="288,5,376,31"/>
+<area shape="rect" id="node7" href="$d3/d00/ifftw_8h.html#af2dde4746bd200ad1a388215f67ffef3" title=" " alt="" coords="280,80,384,105"/>
+<area shape="rect" id="node9" href="$d9/df5/threads_2api_8c.html#af41f5c0f17741a8af49e4de1c8641c93" title=" " alt="" coords="287,376,377,401"/>
+<area shape="rect" id="node10" href="$d9/df5/threads_2api_8c.html#a5f45c87be0485a572a4062fc42b52130" title=" " alt="" coords="263,179,400,204"/>
+<area shape="rect" id="node12" href="$d8/dee/import-wisdom_8c.html#a302c18e9855327fe5f6d475ea9c05916" title=" " alt="" coords="276,228,387,253"/>
+<area shape="rect" id="node13" href="$d7/d66/bench-user_8h.html#a38ae8452266dd516f74f43d07cecd383" title=" " alt="" coords="290,277,374,303"/>
+<area shape="rect" id="node14" href="$d2/da6/export-wisdom_8c.html#a40f33839615bd929d6b2d894e426e635" title=" " alt="" coords="276,327,387,352"/>
+<area shape="rect" id="node15" href="$d3/d00/ifftw_8h.html#ac5d385cf0d1d8f47e4522e0eccc36ab7" title=" " alt="" coords="448,327,525,352"/>
+</map>

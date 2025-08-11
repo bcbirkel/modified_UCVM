@@ -1,0 +1,4 @@
+<map id="pycvm.common.UCVM.vs30" name="pycvm.common.UCVM.vs30">
+<area shape="rect" id="node1" title="Gets the Vs30 values for a given set of points and a CVM to query." alt="" coords="5,5,195,31"/>
+<area shape="rect" id="node2" href="$d9/db5/classpycvm_1_1common_1_1_u_c_v_m.html#a33aaab15135c6d00b585f58364c1384d" title="Given raw UCVM result this function will throw an an error: missing model or invalid data etc by chec..." alt="" coords="243,5,515,31"/>
+</map>

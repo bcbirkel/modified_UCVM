@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['s_5fpole',['S_POLE',['../d5/dcc/_p_j__aeqd_8c.html#a46c8a310cf4c094f8c80e1cb8dc1f911a2b2b9be041478f74a67d868398939c50',1,'S_POLE():&#160;PJ_aeqd.c'],['../d8/d93/_p_j__nsper_8c.html#a46c8a310cf4c094f8c80e1cb8dc1f911a2b2b9be041478f74a67d868398939c50',1,'S_POLE():&#160;PJ_nsper.c']]],
+  ['same',['SAME',['../d6/d61/libbench2_2problem_8c.html#ae6af44502bec0c311120b9605423bca3a57316ad3090cf5cb9a92a3ec55dc18e9',1,'problem.c']]],
+  ['sleepy',['SLEEPY',['../d3/d00/ifftw_8h.html#af5344d4d5eac835199774eec6ce1b1bda3e452505e714167c5d4f3081f857c51e',1,'ifftw.h']]],
+  ['slvdescs',['SLVDESCS',['../d3/d00/ifftw_8h.html#a4c639ff20a83cad3136b7ba22a1afdf8afc1bb55700db4d4f3d55b22a88bfd963',1,'ifftw.h']]],
+  ['snyder_5fpoly_5fcube',['SNYDER_POLY_CUBE',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10a90dd877964a69279c6b6139ad5369a12',1,'PJ_isea.c']]],
+  ['snyder_5fpoly_5fdodecahedron',['SNYDER_POLY_DODECAHEDRON',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10ae73e559f3f610c4bab1bc1003d171fb2',1,'PJ_isea.c']]],
+  ['snyder_5fpoly_5fhexagon',['SNYDER_POLY_HEXAGON',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10af8ceee7cc4cc6964ac5a1d85ccba1c76',1,'PJ_isea.c']]],
+  ['snyder_5fpoly_5ficosahedron',['SNYDER_POLY_ICOSAHEDRON',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10a0365a7b6a31151b3a01d9ba2ffd9579c',1,'PJ_isea.c']]],
+  ['snyder_5fpoly_5foctahedron',['SNYDER_POLY_OCTAHEDRON',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10a2620d922391c4d3fee025040a3562b9a',1,'PJ_isea.c']]],
+  ['snyder_5fpoly_5fpentagon',['SNYDER_POLY_PENTAGON',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10a18b40903a5c30a16309ec748c4080949',1,'PJ_isea.c']]],
+  ['snyder_5fpoly_5ftetrahedron',['SNYDER_POLY_TETRAHEDRON',['../da/d35/_p_j__isea_8c.html#ac0a0bfa0716e08e8e79b5cfe2db73d10aa93c6fb9f6ac3d1bcd2bdb9c0e6ee776',1,'PJ_isea.c']]],
+  ['solvers',['SOLVERS',['../d3/d00/ifftw_8h.html#a4c639ff20a83cad3136b7ba22a1afdf8a63e5a4907b0603eefb3a9f0c96751b25',1,'ifftw.h']]],
+  ['south',['south',['../db/dcd/struct_cap_map.html#a292580cfeb87080b6d0c49d808340627a51d7dcdd67331ee0ae6ae520fb42936b',1,'CapMap']]],
+  ['square_5fafter',['SQUARE_AFTER',['../d3/d99/ifftw-mpi_8h.html#aabdec9b19500a5c3a28b06e007f67c41a2d9890587b3bf7ca641ec78eb8a5668b',1,'ifftw-mpi.h']]],
+  ['square_5fbefore',['SQUARE_BEFORE',['../d3/d99/ifftw-mpi_8h.html#aabdec9b19500a5c3a28b06e007f67c41a333e29506a640c268b998910e7c88cde',1,'ifftw-mpi.h']]],
+  ['square_5fmiddle',['SQUARE_MIDDLE',['../d3/d99/ifftw-mpi_8h.html#aabdec9b19500a5c3a28b06e007f67c41afb59f1fa0cd5fa7906249e09197faa2e',1,'ifftw-mpi.h']]],
+  ['stat_5fmax_5frho',['STAT_MAX_RHO',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077a799de9018080a3bd110efb4c797a521e',1,'um_stat.h']]],
+  ['stat_5fmax_5fvp',['STAT_MAX_VP',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077a408410aca427002e13df0f4bd1c603ef',1,'um_stat.h']]],
+  ['stat_5fmax_5fvs',['STAT_MAX_VS',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077a0949fa4d659ccd4a2c612eff8f8f434b',1,'um_stat.h']]],
+  ['stat_5fmin_5fratio',['STAT_MIN_RATIO',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077a847fad0dbbe3f3d32b7d753a77d920a7',1,'um_stat.h']]],
+  ['stat_5fmin_5frho',['STAT_MIN_RHO',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077ad0f710979adfbc6ddd4abc5c71d5f3b9',1,'um_stat.h']]],
+  ['stat_5fmin_5fvp',['STAT_MIN_VP',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077a4f4241176797cd0440265f59a40e1d32',1,'um_stat.h']]],
+  ['stat_5fmin_5fvs',['STAT_MIN_VS',['../d3/d63/um__stat_8h.html#a8bf61ab8e8cdacc870766e27efb25077a847ffb2583a7059bc3a745d1e07419ea',1,'um_stat.h']]],
+  ['strides',['STRIDES',['../d3/d00/ifftw_8h.html#a4c639ff20a83cad3136b7ba22a1afdf8a0242c8b378e105f23fa63c52c70ae053',1,'ifftw.h']]]
+];

@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['java_5forg_5fproj4_5fpj_5fallocategeopj',['Java_org_proj4_PJ_allocateGeoPJ',['../dd/d0b/org__proj4___p_j_8h.html#a40325f69f10fab32b725f44342e414c2',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fallocatepj',['Java_org_proj4_PJ_allocatePJ',['../dd/d0b/org__proj4___p_j_8h.html#aa0507a5ba67d86bd5b0f9d3e96979271',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5ffinalize',['Java_org_proj4_PJ_finalize',['../dd/d0b/org__proj4___p_j_8h.html#a91ce823f34815b31cf525e9f3bd51425',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetaxisdirections',['Java_org_proj4_PJ_getAxisDirections',['../dd/d0b/org__proj4___p_j_8h.html#a09c4ba6a549ca5ba99b0e67eeb76d5e2',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetdefinition',['Java_org_proj4_PJ_getDefinition',['../dd/d0b/org__proj4___p_j_8h.html#a401e7ff1934b52044daf0ed40684b5f2',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgeteccentricitysquared',['Java_org_proj4_PJ_getEccentricitySquared',['../dd/d0b/org__proj4___p_j_8h.html#a8cfa22aea921b935910348c9799d5cfe',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetgreenwichlongitude',['Java_org_proj4_PJ_getGreenwichLongitude',['../dd/d0b/org__proj4___p_j_8h.html#a77d4e541ab5de2f74bc79fbe023085ee',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetlasterror',['Java_org_proj4_PJ_getLastError',['../dd/d0b/org__proj4___p_j_8h.html#a8ca424d18235a1c83079d20f96d7441f',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetlinearunittometre',['Java_org_proj4_PJ_getLinearUnitToMetre',['../dd/d0b/org__proj4___p_j_8h.html#a26ef6486f7e4c064e879e42e63adabcd',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetsemimajoraxis',['Java_org_proj4_PJ_getSemiMajorAxis',['../dd/d0b/org__proj4___p_j_8h.html#adf620a5503a0986f5a16a7bfe1aba8f1',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetsemiminoraxis',['Java_org_proj4_PJ_getSemiMinorAxis',['../dd/d0b/org__proj4___p_j_8h.html#a5b9b3b6c1bc338d9f159f34b272475f3',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgettype',['Java_org_proj4_PJ_getType',['../dd/d0b/org__proj4___p_j_8h.html#a5851c79cd911026c0bec111e192ac505',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5fgetversion',['Java_org_proj4_PJ_getVersion',['../dd/d0b/org__proj4___p_j_8h.html#a7a1a41f2abb452cd8c677507b24fdf70',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5ftostring',['Java_org_proj4_PJ_toString',['../dd/d0b/org__proj4___p_j_8h.html#a64903605891d248e902e101edf3492a6',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fpj_5ftransform',['Java_org_proj4_PJ_transform',['../dd/d0b/org__proj4___p_j_8h.html#ac570b5ef843e003ee5f896736913df9f',1,'org_proj4_PJ.h']]],
+  ['java_5forg_5fproj4_5fprojections_5fgetellipsinfo',['Java_org_proj4_Projections_getEllipsInfo',['../d0/dab/org__proj4___projections_8h.html#a921131fd5465f31b653d97d97b430923',1,'org_proj4_Projections.h']]],
+  ['java_5forg_5fproj4_5fprojections_5fgetprojinfo',['Java_org_proj4_Projections_getProjInfo',['../d0/dab/org__proj4___projections_8h.html#a7231a9ff00ee1d5ca2ccb667ed4ac594',1,'org_proj4_Projections.h']]],
+  ['java_5forg_5fproj4_5fprojections_5ftransform',['Java_org_proj4_Projections_transform',['../d0/dab/org__proj4___projections_8h.html#aa49f66ac9291dd88aa16cec8ec4ff898',1,'org_proj4_Projections.h']]]
+];

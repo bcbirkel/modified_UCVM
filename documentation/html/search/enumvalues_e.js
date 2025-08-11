@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['r2hc00',['R2HC00',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a9cca45431e79a74925e943b64c884e1f',1,'codelet-rdft.h']]],
+  ['r2hc01',['R2HC01',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a39e56394f9296c5f2b600245ec7f0db5',1,'codelet-rdft.h']]],
+  ['r2hc10',['R2HC10',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a4c0a3748e8a93f39497348ee3178464a',1,'codelet-rdft.h']]],
+  ['r2hc11',['R2HC11',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4af4c5036cea45c444385f09be81137bfa',1,'codelet-rdft.h']]],
+  ['r2r_5fdht',['R2R_DHT',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a87ae75e05e63c73f86a74d5ee7b5dccc',1,'bench-user.h']]],
+  ['r2r_5fhc2r',['R2R_HC2R',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a61d49cc9aab6a9da17e225492146817f',1,'bench-user.h']]],
+  ['r2r_5fr2hc',['R2R_R2HC',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a3a5268413511f6910f4c9e20deb534ed',1,'bench-user.h']]],
+  ['r2r_5fredft00',['R2R_REDFT00',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a0501e92f81b7460b9137cf8a74d1e256',1,'bench-user.h']]],
+  ['r2r_5fredft01',['R2R_REDFT01',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a471aacf1a9dcc4a57455ab521ad1db1d',1,'bench-user.h']]],
+  ['r2r_5fredft10',['R2R_REDFT10',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a93826c85a156e6af05700a481c26bb14',1,'bench-user.h']]],
+  ['r2r_5fredft11',['R2R_REDFT11',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158aef1a0967a7f64bfb5cdcf62a22346ab4',1,'bench-user.h']]],
+  ['r2r_5frodft00',['R2R_RODFT00',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a55d3d738d553f39443f3fb7bde0ab765',1,'bench-user.h']]],
+  ['r2r_5frodft01',['R2R_RODFT01',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158ad1408cf17a1f2bc2bfb8f440d74a4431',1,'bench-user.h']]],
+  ['r2r_5frodft10',['R2R_RODFT10',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158a196ca220d2f75dfcea5a07a3bc613905',1,'bench-user.h']]],
+  ['r2r_5frodft11',['R2R_RODFT11',['../d7/d66/bench-user_8h.html#ad06063882e8517c2f7e533fb38906158ac75650e2cd42896d2016b77dfb0d6084',1,'bench-user.h']]],
+  ['redft00',['REDFT00',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a9ab97cd03c732c5b8bfe02a4cd57e66a',1,'codelet-rdft.h']]],
+  ['redft01',['REDFT01',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a278784b7030fae2de67d6f41f5cb0129',1,'codelet-rdft.h']]],
+  ['redft10',['REDFT10',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a25571269d5eb2b6d4be2a6eb03fa5159',1,'codelet-rdft.h']]],
+  ['redft11',['REDFT11',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a6514b07367ee130e37d9993a900c2a4e',1,'codelet-rdft.h']]],
+  ['reqarg',['REQARG',['../de/dba/my-getopt_8h.html#adc29c2ff13d900c2f185ee95427fb06ca8e7f376dbec88571cf360e19d3a9ddd5',1,'my-getopt.h']]],
+  ['rodft00',['RODFT00',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a72c278bebf933272b7016024fc385c67',1,'codelet-rdft.h']]],
+  ['rodft01',['RODFT01',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a19120c5faf3680979f05c48456e30449',1,'codelet-rdft.h']]],
+  ['rodft10',['RODFT10',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a907133b2a68d22a6b3533e39dbbf9884',1,'codelet-rdft.h']]],
+  ['rodft11',['RODFT11',['../de/d5a/codelet-rdft_8h.html#aeb3939ccf8408050c648993dc0d564f4a7371174a48429db175b214c7e1517c89',1,'codelet-rdft.h']]]
+];

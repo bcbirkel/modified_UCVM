@@ -1,0 +1,13 @@
+<map id="planner_s" name="planner_s">
+<area shape="rect" id="node1" title=" " alt="" coords="93,464,173,489"/>
+<area shape="rect" id="node2" href="$d6/d95/structflags__t.html" title=" " alt="" coords="5,179,66,204"/>
+<area shape="rect" id="node11" href="$df/d35/structsolution__s.html" title=" " alt="" coords="43,277,124,303"/>
+<area shape="rect" id="node3" href="$dc/d4e/structslvdesc__s.html" title=" " alt="" coords="156,364,236,389"/>
+<area shape="rect" id="node4" href="$dc/da5/structsolver__s.html" title=" " alt="" coords="160,277,231,303"/>
+<area shape="rect" id="node5" href="$d0/dbe/structsolver__adt.html" title=" " alt="" coords="153,179,236,204"/>
+<area shape="rect" id="node6" href="$d4/de6/structplan__s.html" title=" " alt="" coords="204,92,265,117"/>
+<area shape="rect" id="node9" href="$d7/dc7/structplanner__adt.html" title=" " alt="" coords="227,228,319,253"/>
+<area shape="rect" id="node7" href="$dc/d49/structopcnt.html" title=" " alt="" coords="165,5,219,31"/>
+<area shape="rect" id="node8" href="$d3/d63/structplan__adt.html" title=" " alt="" coords="242,5,315,31"/>
+<area shape="rect" id="node10" href="$d0/d7d/structhashtab.html" title=" " alt="" coords="45,364,114,389"/>
+</map>

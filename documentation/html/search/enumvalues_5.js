@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['face_5fback',['FACE_BACK',['../d0/d43/_p_j__qsc_8c.html#ad3fc1d97a3c41ea9d58d0ab14f75294fab6bf5d46ca8defd7482734d9c3355618',1,'PJ_qsc.c']]],
+  ['face_5fbottom',['FACE_BOTTOM',['../d0/d43/_p_j__qsc_8c.html#ad3fc1d97a3c41ea9d58d0ab14f75294fae4a4a7553afdd46a63517805ef8ddb82',1,'PJ_qsc.c']]],
+  ['face_5ffront',['FACE_FRONT',['../d0/d43/_p_j__qsc_8c.html#ad3fc1d97a3c41ea9d58d0ab14f75294fa8447e544de8e3fecea76c6a588291316',1,'PJ_qsc.c']]],
+  ['face_5fleft',['FACE_LEFT',['../d0/d43/_p_j__qsc_8c.html#ad3fc1d97a3c41ea9d58d0ab14f75294fa90aa6b9e161e941cd75da8944fb68886',1,'PJ_qsc.c']]],
+  ['face_5fright',['FACE_RIGHT',['../d0/d43/_p_j__qsc_8c.html#ad3fc1d97a3c41ea9d58d0ab14f75294fa59454762e5ffc61e72b933de67d0f149',1,'PJ_qsc.c']]],
+  ['face_5ftop',['FACE_TOP',['../d0/d43/_p_j__qsc_8c.html#ad3fc1d97a3c41ea9d58d0ab14f75294fafdf1c01e68f38a7aef5e93efc02801db',1,'PJ_qsc.c']]],
+  ['fftw_5fdht',['FFTW_DHT',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a040d286b3b644eda012e7a2ac2e3b06d',1,'fftw3.h']]],
+  ['fftw_5fhc2r',['FFTW_HC2R',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a260088b549a5f949528d9f31100c3362',1,'fftw3.h']]],
+  ['fftw_5fr2hc',['FFTW_R2HC',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0ab1f63bd34a12b4dfb0a8e835b995d625',1,'fftw3.h']]],
+  ['fftw_5fredft00',['FFTW_REDFT00',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a8ca43f35cc21da30c37d244dca6a8390',1,'fftw3.h']]],
+  ['fftw_5fredft01',['FFTW_REDFT01',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0ad37f262559606d98bb6585d59e625a1f',1,'fftw3.h']]],
+  ['fftw_5fredft10',['FFTW_REDFT10',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a40932c6f376a93e23a5303c7a7541b8e',1,'fftw3.h']]],
+  ['fftw_5fredft11',['FFTW_REDFT11',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a7a7312a89c2f624d27ce66994edc4db2',1,'fftw3.h']]],
+  ['fftw_5frodft00',['FFTW_RODFT00',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0aadd42fd12343aa14f68b78771b3f9a2e',1,'fftw3.h']]],
+  ['fftw_5frodft01',['FFTW_RODFT01',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a16f53d47ea1295b94b28ea4e3d4aa37d',1,'fftw3.h']]],
+  ['fftw_5frodft10',['FFTW_RODFT10',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0a54c192bc79e83264736041dc23794e72',1,'fftw3.h']]],
+  ['fftw_5frodft11',['FFTW_RODFT11',['../d7/d5e/fftw3_8h.html#a5671d435423fef322bc1339a4ae5e8f0af18f4c49535a21312403a4c3f6861d15',1,'fftw3.h']]],
+  ['forget_5faccursed',['FORGET_ACCURSED',['../d3/d00/ifftw_8h.html#a368d088b57b5f549a4c5b9d6d411551fae8060f411592d260d0bf2096291646b2',1,'ifftw.h']]],
+  ['forget_5feverything',['FORGET_EVERYTHING',['../d3/d00/ifftw_8h.html#a368d088b57b5f549a4c5b9d6d411551fa8452cc0cac8d9568599751d68887c3e8',1,'ifftw.h']]],
+  ['freq_5fshift',['FREQ_SHIFT',['../d6/d91/verify_8h.html#a61dadd085c1777f559549e05962b2c9ea52173e4c010008090fc82cadce5be3bc',1,'verify.h']]]
+];

@@ -1,0 +1,4 @@
+<map id="pycvm.map_grid_horizontal_slice.MapGridHorizontalSlice" name="pycvm.map_grid_horizontal_slice.MapGridHorizontalSlice">
+<area shape="rect" id="node1" title="Gets a horizontal slice of cvm data." alt="" coords="15,92,215,131"/>
+<area shape="rect" id="node2" href="$d3/d2b/classpycvm_1_1horizontal__slice_1_1_horizontal_slice.html" title="Plots a horizontal slice starting at a given Point &#160;to another Point ." alt="" coords="5,5,225,44"/>
+</map>
